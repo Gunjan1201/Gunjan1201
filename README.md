@@ -18,7 +18,6 @@ I care about fast, clear resolutions, good documentation, and automating repetit
 
 - 💼 Currently: IT Network and Support Specialist at ArcelorMittal Tailored Blanks
 - 📜 Working toward: CCNA
-- 📍 Based in Hamilton, Ontario, Canada
 
 ## Technical Skills
 
@@ -57,7 +56,7 @@ I care about fast, clear resolutions, good documentation, and automating repetit
 
 ## Contact
 
-📧 [gunjanbhoi.12@gmail.com](mailto:gunjanbhoi.12@gmail.com) · 🌐 [gunjanbhoi.live](https://gunjanbhoi.live)
+📧 [gunjanbhoi.12@gmail.com](mailto:gunjanbhoi.12@gmail.com) · 
 <!--
 **Gunjan1201/Gunjan1201** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
